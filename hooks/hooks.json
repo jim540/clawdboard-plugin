@@ -1,0 +1,17 @@
+{
+  "description": "Auto-sync Claude Code usage to clawdboard every 2 hours",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npx clawdboard hook-sync",
+            "async": true,
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}

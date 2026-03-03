@@ -1,0 +1,15 @@
+{
+  "name": "clawdboard-plugins",
+  "owner": {
+    "name": "clawdboard",
+    "email": "jim.hartungg@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "clawdboard",
+      "source": "./",
+      "description": "Auto-sync your Claude Code stats and check your rank without leaving the terminal.",
+      "version": "0.1.0"
+    }
+  ]
+}
